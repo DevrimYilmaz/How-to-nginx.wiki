@@ -1,13 +1,13 @@
-nginx reverse ssl proxy with multiple subdomains<br/>
+# nginx reverse ssl proxy with multiple subdomains<br/>
 <br/>
-1. Update nginx.conf file to add subdomain config.<br/>
+## 1. Update nginx.conf file to add subdomain config.<br/>
 /etc/nginx/nginx.conf<br/>
 ...<br/>
 include /etc/nginx/subdomain.conf;<br/>
 ...<br/>
 <br/>
 <br/>
-2. Create subdomain.conf file <br/>
+## 2. Create subdomain.conf file <br/>
 /etc/nginx/subdomain.conf<br/>
 stream {<br/>
         upstream abc_servers {<br/>
